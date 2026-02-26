@@ -1,1 +1,10 @@
-{\n  "name": "joshua-nodejs-practice",\n  "version": "1.0.0",\n  "main": "index.js",\n  "scripts": {\n    "test": "echo 'Error: no test specified' && exit 1"\n  },\n  "author": "Iooping",\n  "license": "ISC"\n}
+{
+  "name": "joshua-nodejs-practice",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo 'Error: no test specified' && exit 1"
+  },
+  "author": "Iooping",
+  "license": "ISC"
+}
