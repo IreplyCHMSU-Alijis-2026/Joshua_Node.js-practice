@@ -1,10 +1,20 @@
-echo '{
+{
   "name": "joshua-nodejs-practice",
   "version": "1.0.0",
+  "description": "A simple CLI inventory system for tracking items",
   "main": "index.js",
+  "bin": {
+    "inventory": "index.js"
+  },
   "scripts": {
-    "test": "echo '\''Error: no test specified'\'' && exit 1"
+    "test": "node test.js || echo \"No tests defined\"",
+    "start": "node server.js",
+    "cli": "node index.js",
+    "web": "node server.js"
   },
   "author": "Iooping",
-  "license": "ISC"
-}' > package.json
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
